@@ -162,6 +162,18 @@ window.RADIO_BM = {
       "artiest": "De Standzakkers",
       "bestand": "muziek/weer-die-cpu.mp3",
       "aflevering": 6
+    },
+    {
+      "titel": "Minus Three Blues",
+      "artiest": "Blind Willie Gold",
+      "bestand": "muziek/minus-three-blues.mp3",
+      "aflevering": 7
+    },
+    {
+      "titel": "Lay Your Sword Down",
+      "artiest": "Leon Tribute",
+      "bestand": "muziek/lay-your-sword-down.mp3",
+      "aflevering": 7
     }
   ]
 };
