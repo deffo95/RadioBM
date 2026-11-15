@@ -54,6 +54,13 @@ window.RADIO_BM = {
       "datum": "2026-09-21",
       "youtube": "https://www.youtube.com/watch?v=X2-TsHopcIA",
       "omschrijving": ""
+    },
+    {
+      "nummer": 7,
+      "titel": "Aflevering 7",
+      "datum": "2026-11-15",
+      "youtube": "https://www.youtube.com/watch?v=pAiyhSbEvXU",
+      "omschrijving": ""
     }
   ],
   "muziek": [
