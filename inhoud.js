@@ -61,6 +61,13 @@ window.RADIO_BM = {
       "datum": "2026-11-15",
       "youtube": "https://www.youtube.com/watch?v=pAiyhSbEvXU",
       "omschrijving": ""
+    },
+    {
+      "nummer": 8,
+      "titel": "Aflevering 8",
+      "datum": "2026-11-23",
+      "youtube": "https://youtu.be/zXScsch6QpY?is=gn4L5ECu_iMf_4DB",
+      "omschrijving": ""
     }
   ],
   "muziek": [
@@ -174,6 +181,18 @@ window.RADIO_BM = {
       "artiest": "Leon Tribute",
       "bestand": "muziek/lay-your-sword-down.mp3",
       "aflevering": 7
+    },
+    {
+      "titel": "Higher Than 3",
+      "artiest": "The Battle Crew",
+      "bestand": "muziek/higher-than-3.mp3",
+      "aflevering": 8
+    },
+    {
+      "titel": "Jump the Stand",
+      "artiest": "Madness Machine",
+      "bestand": "muziek/jump-the-stand.mp3",
+      "aflevering": 8
     }
   ]
 };
