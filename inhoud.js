@@ -68,6 +68,13 @@ window.RADIO_BM = {
       "datum": "2026-11-23",
       "youtube": "https://youtu.be/zXScsch6QpY?is=gn4L5ECu_iMf_4DB",
       "omschrijving": ""
+    },
+    {
+      "nummer": 9,
+      "titel": "Aflevering 9",
+      "datum": "2026-11-29",
+      "youtube": "https://www.youtube.com/watch?v=Yl4N_Y5m0P4",
+      "omschrijving": ""
     }
   ],
   "muziek": [
@@ -193,6 +200,18 @@ window.RADIO_BM = {
       "artiest": "Madness Machine",
       "bestand": "muziek/jump-the-stand.mp3",
       "aflevering": 8
+    },
+    {
+      "titel": "All That Gold",
+      "artiest": "Goldboy",
+      "bestand": "muziek/all-that-gold.mp3",
+      "aflevering": 9
+    },
+    {
+      "titel": "Check the Sheet",
+      "artiest": "Goldboy",
+      "bestand": "muziek/check-the-sheet.mp3",
+      "aflevering": 9
     }
   ]
 };
